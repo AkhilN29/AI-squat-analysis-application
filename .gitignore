@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+models/*.task
+.env
+.DS_Store
+samples/*.mp4
+samples/*.mov
+samples/*.webm
+frontend/node_modules/
+frontend/dist/
+docs/BUILD_STORY.md
